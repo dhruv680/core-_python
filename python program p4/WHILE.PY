@@ -1,0 +1,10 @@
+rows = int(input("enter the rows"))
+
+i = 1
+while i <= rows:
+    j = 0
+    while j < i:
+        print("*", end="")
+        j += 1
+    print()
+    i += 1
